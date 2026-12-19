@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.0.5",
-  "title": "Lunc Launcher v1.0.5 - Giao Dien Moi & Bo Icon Toi Gian",
+  "version": "1.0.6",
+  "title": "Lunc Launcher v1.0.6 - Sanh Cho & Toi Uu Chong Lag Toan Dien",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Thiet ke lai giao dien Obsidian Tactile Glass phong cach Uiverse & Lucian Labs\n- Thay moi toan bo bo icon net manh toi gian (Home, Ban be, Ban do, Su kien, Mods, Tai khoan, Cai dat)\n- Them cong tac gat hien dai trong Cai dat va lam sach 100% thong bao cho nguoi choi",
+  "notes": "- Them man hinh Sanh Cho (Splash Screen) co hieu ung loading muot ngay khi mo launcher\n- Toi uu chong lag: cache anh GPU Direct3D VRAM, cache Font khong ton GC, va loai bo 100% repaint thua\n- Nang cap hieu ung anh sang sanh cho va thanh tai muot ma hon",
   "mandatory": false
 }
