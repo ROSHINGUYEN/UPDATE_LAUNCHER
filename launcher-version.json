@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.0.6",
-  "title": "Lunc Launcher v1.0.6 - Sanh Cho & Toi Uu Chong Lag Toan Dien",
+  "version": "1.0.7",
+  "title": "Lunc Launcher v1.0.7 - Cap Nhat IP Mobile Moi",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Them man hinh Sanh Cho (Splash Screen) co hieu ung loading muot ngay khi mo launcher\n- Toi uu chong lag: cache anh GPU Direct3D VRAM, cache Font khong ton GC, va loai bo 100% repaint thua\n- Nang cap hieu ung anh sang sanh cho va thanh tai muot ma hon",
+  "notes": "- Cap nhat IP Mobile Bedrock moi: psychic-avian.tun.ply.gg:19132 (UDP: 147.185.221.220:32475)\n- Cap nhat link Discord chinh thuc trong ban Mobile APK",
   "mandatory": false
 }
