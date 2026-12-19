@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.1.2",
-  "title": "Lunc Launcher v1.1.2 - Sua Loi Ket Tien Trinh & Tu Mo Lai Cua So",
+  "version": "1.2.0",
+  "title": "Lunc Launcher v1.2.0 - Kho Skin 3D 360° & Nguoi Choi Online That",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Sua triet de loi bao 'Lunc Launcher dang chay roi' khi cua so bi an hoac thu nho: bam mo lai se tu dong hien cua so len ngay lap tuc",
+  "notes": "- Nang cap Kho Skin 3D xoay 360 do bang chuot + thu vien chon lai Skin cu\n- Xoa du lieu ban be gia, hien thi danh sach nguoi choi online that tu may chu\n- Hien thi dung Username Ely.by (khong hien email Gmail)\n- Sua man hinh Sanh Cho chay xong 100% moi mo giao dien chinh & nang cap hop thoai chon anh Windows 11",
   "mandatory": false
 }
