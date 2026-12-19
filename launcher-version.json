@@ -1,9 +1,8 @@
 {
-  "version": "1.2.4",
-  "title": "Lunc Launcher v1.2.4 - Hien Version Sanh & Loading 60 FPS Muot",
+  "version": "1.2.5",
+  "title": "Lunc Launcher v1.2.5 — Sửa lỗi mở sảnh, thanh % & ẩn thanh tác vụ",
+  "notes": "- Sửa triệt để lỗi chạy xong màn hình Loading không tự mở sảnh chính (phải bấm 2 lần)\n- Hiện rõ thanh tiến trình % ngay khi bấm Chơi & khi tải file Minecraft 26.3\n- Tự động ẩn hoàn toàn Lunc Launcher khỏi thanh Taskbar khi vào Minecraft (tự hiện lại khi thoát game)\n- Sửa nút DỪNG GAME không còn xoay tròn khi game đang chạy",
   "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/lunc-launcher.jar",
-  "apkUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/LuncLauncher.apk",
-  "sha256": "",
-  "notes": "- Hien thi nhan phien ban (v1.2.4) ngay tren thanh tieu de sanh chinh\n- Nang cap Sảnh Chờ 60 FPS cache anh GPU (chay muot deu 0% -> 100%, het giat lag)\n- Hien thi tung buoc kiem tra & tai tep game ro rang tren thanh tien trinh\n- Loai bo 100% cua so den CMD khi cap nhat (dung wscript an hoan toan)",
+  "sha256": "826e8ff6aac068cbb4ecf3e0a0180e23db9cd437a507d482a770097288e84222",
   "mandatory": false
 }
