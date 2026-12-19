@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.1.1",
-  "title": "Lunc Launcher v1.1.1 - Hop Thoai Chon Tep & Thu Muc Windows 11",
+  "version": "1.1.2",
+  "title": "Lunc Launcher v1.1.2 - Sua Loi Ket Tien Trinh & Tu Mo Lai Cua So",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Thay the hop thoai chon anh Skin va chon thu muc game cu sang cua so Windows 11 Explorer chuan (co xem truoc anh PNG, tim kiem nhanh, giao dien hien dai)",
+  "notes": "- Sua triet de loi bao 'Lunc Launcher dang chay roi' khi cua so bi an hoac thu nho: bam mo lai se tu dong hien cua so len ngay lap tuc",
   "mandatory": false
 }
