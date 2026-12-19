@@ -12,12 +12,18 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout SHA-256 repository
+        run: |
+          git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" .
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           name: Lunc Launcher ${{ github.ref_name }}
-          body: "Bản cập nhật chính thức Lunc Launcher ${{ github.ref_name }} (PC & Mobile Crossplay 26.3)."
+          body: |
+            - Sửa triệt để lỗi tự động cập nhật & hộp thoại cập nhật 1 chạm
+            - Kho Skin 3D xoay 360° bằng chuột + thư viện chọn lại Skin cũ
+            - Hiển thị danh sách người chơi online thật từ máy chủ & đúng Username Ely.by
+            - Màn hình Sảnh Chờ chạy mượt đủ 100% rồi mới mở giao diện chính
           files: |
             releases/lunc-launcher.jar
             releases/LuncLauncher.apk
