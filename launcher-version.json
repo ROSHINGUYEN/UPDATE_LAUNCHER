@@ -1,9 +1,9 @@
-﻿{
-  "version": "1.2.0",
-  "title": "Lunc Launcher v1.2.0 - Kho Skin 3D 360° & Nguoi Choi Online That",
-  "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
-  "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
+{
+  "version": "1.2.1",
+  "title": "Lunc Launcher v1.2.1 - Sua Loi Cap Nhat & Giao Dien Sac Net",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/lunc-launcher.jar",
+  "apkUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Nang cap Kho Skin 3D xoay 360 do bang chuot + thu vien chon lai Skin cu\n- Xoa du lieu ban be gia, hien thi danh sach nguoi choi online that tu may chu\n- Hien thi dung Username Ely.by (khong hien email Gmail)\n- Sua man hinh Sanh Cho chay xong 100% moi mo giao dien chinh & nang cap hop thoai chon anh Windows 11",
+  "notes": "- Sua triet de loi khong hien hop thoai Cap Nhat khi co ban moi (tu dong chuyen sang kenh cap nhat nhanh, khong gioi han luot tai)\n- Lam sac net khung thoai linh vat Nghe Lunc & bo toan bo chu ky thuat trong Quan ly Mods\n- Dong bo Kho Skin 3D 360 do, danh sach nguoi choi online that & Username Ely.by",
   "mandatory": false
 }
