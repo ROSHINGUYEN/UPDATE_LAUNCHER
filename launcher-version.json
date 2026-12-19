@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.1.0",
-  "title": "Lunc Launcher v1.1.0 - Dang Nhap Ely.by & Loading Muot 100%",
+  "version": "1.1.1",
+  "title": "Lunc Launcher v1.1.1 - Hop Thoai Chon Tep & Thu Muc Windows 11",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Go bo dang nhap Xbox, thay bang dang nhap Ely.by mien phi (ho tro dong bo Skin Online & Danh sach ban be)\n- Sua thanh tien trinh Sanh Cho (Splash Screen) chay muot tron ven 0% -> 100% truoc khi mo launcher\n- Nang cap thanh tai & nut CHOI NGAY co hieu ung chuyen dong muot va vong xoay loading sac net",
+  "notes": "- Thay the hop thoai chon anh Skin va chon thu muc game cu sang cua so Windows 11 Explorer chuan (co xem truoc anh PNG, tim kiem nhanh, giao dien hien dai)",
   "mandatory": false
 }
