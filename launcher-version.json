@@ -1,8 +1,8 @@
 {
-  "version": "1.2.11",
-  "title": "Lunc Launcher v1.2.11 — Đồng Bộ % Tải, Cài Đặt Game Chuẩn & Mở Nhanh",
-  "notes": "- Đồng bộ 100% chữ và thanh tiến trình % khi tải dữ liệu game\n- Mặc định cấp RAM khuyên dùng 4 GB (4096 MB) cho máy >= 6 GB RAM\n- Cài đặt game mặc định chuẩn: bỏ qua màn hình Narrator, Tiếng Việt, toàn bộ âm thanh 50%, Tự động nhảy Bật, Shift trái chạy nhanh, Ctrl trái rón rén\n- Tăng tốc gấp đôi màn hình Loading -> mở sảnh chính siêu nhanh\n- Thoát Minecraft tự đóng hẳn Launcher (không bật lại sảnh chính, tối ưu RAM/CPU)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.11/releases/lunc-launcher.jar",
-  "sha256": "50363c241bc439c7ac101a4d3da9d0725156af689a3d295e52ebdecef3a1d988",
+  "version": "1.3.0",
+  "title": "Lunc Launcher v1.3.0 — Voice Chat Tích Hợp & Dọn Sạch Source PC",
+  "notes": "- Tích hợp tab Voice Chat mới ngay trong Launcher: chọn Micro/Loa Windows, thanh đo âm thanh trực tiếp, thử Mic, lọc ồn (VAD), Tắt Mic/Loa và danh sách người đang nói\n- Hỗ trợ Tham gia phòng Voice UDP, tự Mở phòng Host (cổng UDP 24455) và nút 1 chạm Vào Voice Discord — giữ kết nối ngầm khi vào Minecraft\n- Đã gỡ bỏ hoàn toàn các tệp APK/Android thừa khỏi mã nguồn để tập trung tối ưu 100% cho PC",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.0/releases/lunc-launcher.jar",
+  "sha256": "80e23ab11db6ae004b4d0d2736ace24b795773d67e084d25eee325987d1fa029",
   "mandatory": false
 }

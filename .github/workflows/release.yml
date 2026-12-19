@@ -26,5 +26,4 @@ jobs:
             - Màn hình Sảnh Chờ chạy mượt đủ 100% rồi mới mở giao diện chính
           files: |
             releases/lunc-launcher.jar
-            releases/LuncLauncher.apk
             launcher-version.json
