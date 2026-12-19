@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.0.8",
-  "title": "Lunc Launcher v1.0.8 - Quan Ly Skin PNG & Sua Loi Dang Nhap Xbox",
+  "version": "1.0.9",
+  "title": "Lunc Launcher v1.0.9 - Tach Rieng Danh Muc Skin & Tai Khoan",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Them tinh nang chon anh Skin Minecraft (.png 64x64 / 64x32 / 128x128) co xem truoc truc tiep va tu dong ap dung vao game\n- Sua loi luu tai khoan va sua loi treo cong dang nhap Microsoft / Xbox khi thu lai",
+  "notes": "- Tach rieng 2 danh muc doc lap tren thanh menu: Skin nhan vat (co san khau xem truoc lon) va Tai khoan\n- Them icon ao Skin net manh toi gian dong bo giao dien",
   "mandatory": false
 }
