@@ -1,8 +1,8 @@
 {
-  "version": "1.2.7",
-  "title": "Lunc Launcher v1.2.7 — Kho Skin 3D & Sửa Cập Nhật",
-  "notes": "- Ghi đè đầy đủ cả 9 skin mặc định mới (wide + slim) cho người chơi Offline\n- Thêm nút Tải Skin lên Ely.by ngay trong Kho Skin 3D để đồng bộ toàn bộ người chơi trong server\n- Sửa triệt để lỗi sai mã SHA-256 khi cập nhật (chống cache CDN + tải trực tiếp theo tag phiên bản)\n- Làm mới giao diện thông báo & hộp thoại cập nhật sắc nét, không lỗi ký tự hay cắt chữ",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.7/releases/lunc-launcher.jar",
-  "sha256": "17c4836a18d77c17474c6ad6956c5c6df6136f3e02aeb471f9dfe14be8ef5dd5",
+  "version": "1.2.8",
+  "title": "Lunc Launcher v1.2.8 — Cập Nhật Tức Thì Không Cache",
+  "notes": "- Nâng cấp cơ chế tự cập nhật đọc trực tiếp tag phát hành mới nhất (0 giây trễ cache, không giới hạn API, không bao giờ sai mã SHA-256)\n- Kho Skin 3D chuẩn Multiplayer: ghi đè đủ 9 skin mặc định Offline + nút Tải Skin lên Ely.by\n- Sửa giao diện thông báo & hộp thoại cập nhật sắc nét, không lỗi ký tự\n- Đóng tức thì không treo + tự làm mới người chơi online mỗi 20 giây",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.8/releases/lunc-launcher.jar",
+  "sha256": "c4debb17fd92452eae72622eeac2b8aa2ac137a698ae6c57d4f407298aaf168e",
   "mandatory": false
 }
