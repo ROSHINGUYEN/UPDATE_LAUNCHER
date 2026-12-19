@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "title": "Lunc Launcher v1.3.0 — Voice Chat Tích Hợp & Dọn Sạch Source PC",
-  "notes": "- Tích hợp tab Voice Chat mới ngay trong Launcher: chọn Micro/Loa Windows, thanh đo âm thanh trực tiếp, thử Mic, lọc ồn (VAD), Tắt Mic/Loa và danh sách người đang nói\n- Hỗ trợ Tham gia phòng Voice UDP, tự Mở phòng Host (cổng UDP 24455) và nút 1 chạm Vào Voice Discord — giữ kết nối ngầm khi vào Minecraft\n- Đã gỡ bỏ hoàn toàn các tệp APK/Android thừa khỏi mã nguồn để tập trung tối ưu 100% cho PC",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.0/releases/lunc-launcher.jar",
-  "sha256": "80e23ab11db6ae004b4d0d2736ace24b795773d67e084d25eee325987d1fa029",
+  "version": "1.3.1",
+  "title": "Lunc Launcher v1.3.1 — Mod Simple Voice Chat & Tab Giới Thiệu",
+  "notes": "- Tích hợp cài đặt 1 chạm Mod Simple Voice Chat (26.3) trực tiếp từ Modrinth vào thư mục mods/ ngay trong tab Voice Chat\n- Thêm tab Giới thiệu mới: giới thiệu Lunc Launcher, thông tin máy chủ Thế Giới Sinh Tồn Lunc (IP PC & PE, Discord), tác giả Roshi Nguyen, phiên bản hiện tại và danh sách Mods đang cài thực tế",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.1/releases/lunc-launcher.jar",
+  "sha256": "5c273f2a54140c58f765175ed8eda3423df283092f44965af5b6d4923055ac45",
   "mandatory": false
 }
