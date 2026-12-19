@@ -1,8 +1,8 @@
 {
-  "version": "1.2.9",
-  "title": "Lunc Launcher v1.2.9 — Cài Đặt Game Chuẩn & Skin Ely.by",
-  "notes": "- Thay nút chính trong Kho Skin 3D thành Tải Skin lên Ely.by (vẫn giữ nút phụ Xem thử .png)\n- Sửa lỗi bật Toàn màn hình trong Launcher nhưng vào game không toàn màn hình (đồng bộ trực tiếp vào options.txt)\n- Tự động cấu hình sẵn vào game: toàn bộ âm thanh 50%, bật Nhảy tự động, phím Shift chạy nhanh & phím Ctrl rón rén",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.9/releases/lunc-launcher.jar",
-  "sha256": "1ab292cc8628e3a895f070accb78d3432116cb8bce28a9fc6156721c0eb4995f",
+  "version": "1.2.10",
+  "title": "Lunc Launcher v1.2.10 — Xem Trước 3D Trực Tiếp Skin Ely.by",
+  "notes": "- Tự động tải Skin Online trực tiếp từ tài khoản Ely.by (skinsystem.ely.by) về khung xem trước 3D 360° trong Launcher\n- Thêm nút Đồng bộ Skin Ely.by để tải lại skin mới ngay sau khi bạn thêm skin trên https://ely.by/skins/add\n- Giữ nguyên cấu hình chuẩn vào game: Toàn màn hình, âm thanh 50%, nhảy tự động, Shift chạy & Ctrl rón rén",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.10/releases/lunc-launcher.jar",
+  "sha256": "66a76c5ebfbf192d8724e5e9cf2a1e7cce0b0ccf68a211115b0d85df8c9385fe",
   "mandatory": false
 }
