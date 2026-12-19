@@ -1,8 +1,8 @@
 {
-  "version": "1.3.6",
-  "title": "Lunc Launcher v1.3.6 — Tự Nạp Fabric 26.3 Cho Simple Voice Chat",
-  "notes": "- Tự động cài & khởi chạy Fabric Loader 0.20.1 cho Minecraft 26.3 khi có mod trong thư mục mods/\n- Sửa triệt để lỗi bấm phím V không hiện Simple Voice Chat trong game (bản cũ chạy Vanilla nên không nạp mod trong mods/)\n- Tự động nạp đầy đủ Simple Voice Chat & mọi mod Fabric bạn bỏ vào thư mục mods/",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.6/releases/lunc-launcher.jar",
-  "sha256": "9468eb47552ce32e3c2e4e1b415cd60efafa26bb5938e39a5e6324e9507e9b38",
+  "version": "1.3.7",
+  "title": "Lunc Launcher v1.3.7 — Tự Mở Lại Launcher Khi Thoát Game",
+  "notes": "- Khi thoát Minecraft, Lunc Launcher sẽ tự động mở lại và đưa lên trước màn hình ngay lập tức\n- Khi đang chơi Minecraft, Launcher vẫn tự ẩn gọn khỏi Taskbar (0% CPU) như cũ",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.7/releases/lunc-launcher.jar",
+  "sha256": "f7941c9e6100db78bb9352184ff6f145fe3ea3ca3f92f1711fcf094420ecec3c",
   "mandatory": false
 }
