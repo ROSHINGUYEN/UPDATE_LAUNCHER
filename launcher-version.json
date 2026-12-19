@@ -1,8 +1,8 @@
 {
-  "version": "1.3.3",
-  "title": "Lunc Launcher v1.3.3 — Tự Cài Simple Voice Chat & Bố Cục Giới Thiệu",
-  "notes": "- Chuyển mục Giới thiệu xuống cuối danh mục bên trái và sửa sạch bố cục chữ (hết tràn ngang, hết thanh cuộn trắng)\n- Tự động tải & cài đặt sẵn Mod Simple Voice Chat (26.3) ngay khi mở Launcher mới\n- Đã bao gồm bản sửa ô chọn Micro/Loa nền tối sắc nét và thanh trượt bo tròn trong tab Voice Chat",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.3/releases/lunc-launcher.jar",
-  "sha256": "067f6f89def1d4abee771f71be439595de095841d60b69e2be0a923c1cf2aeef",
+  "version": "1.3.4",
+  "title": "Lunc Launcher v1.3.4 — Voice Chat Tự Nhận Mic Trong Game",
+  "notes": "- Gỡ bỏ hoàn toàn nút Mở phòng Host & ô nhập IP rườm rà trong tab Voice Chat\n- Tự động cấu hình sẵn Simple Voice Chat (Voice Activation + lọc ồn RNNoise + Micro/Loa/Âm lượng đã chọn) trước khi mở game — vào Minecraft là nói nghe luôn!\n- Giữ lại nút Thử Mic ngay, Tắt Mic, Tắt Loa Voice và Vào Voice Discord gọn đẹp",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.4/releases/lunc-launcher.jar",
+  "sha256": "5a5117908bccd34d93ac5e0c6425e18e2732a14afd7a75440bee521382d00c99",
   "mandatory": false
 }
