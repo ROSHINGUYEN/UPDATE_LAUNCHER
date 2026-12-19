@@ -1,8 +1,8 @@
 {
-  "version": "1.3.5",
-  "title": "Lunc Launcher v1.3.5 — Sửa Chữ Tự Xuống Dòng Hiển Thị Đầy Đủ",
-  "notes": "- Gỡ bỏ toàn bộ kích thước width cố định gây cắt chữ trên màn hình Windows DPI 125%-150%\n- Toàn bộ văn bản trong tab Giới thiệu, Voice Chat, Trang chủ và Bản đồ tự động co giãn & xuống dòng hiển thị 100% đầy đủ, không cắt mép\n- Giữ nguyên toàn bộ tính năng Voice Chat tự nhận Mic vào game & tự cài Simple Voice Chat 26.3",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.5/releases/lunc-launcher.jar",
-  "sha256": "83bdd53ee60f3c2697836b08c608b97a2c599366ea07515ce17971fe7fb18644",
+  "version": "1.3.6",
+  "title": "Lunc Launcher v1.3.6 — Tự Nạp Fabric 26.3 Cho Simple Voice Chat",
+  "notes": "- Tự động cài & khởi chạy Fabric Loader 0.20.1 cho Minecraft 26.3 khi có mod trong thư mục mods/\n- Sửa triệt để lỗi bấm phím V không hiện Simple Voice Chat trong game (bản cũ chạy Vanilla nên không nạp mod trong mods/)\n- Tự động nạp đầy đủ Simple Voice Chat & mọi mod Fabric bạn bỏ vào thư mục mods/",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.6/releases/lunc-launcher.jar",
+  "sha256": "9468eb47552ce32e3c2e4e1b415cd60efafa26bb5938e39a5e6324e9507e9b38",
   "mandatory": false
 }
