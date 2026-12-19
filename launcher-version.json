@@ -1,8 +1,8 @@
 ﻿{
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "Lunc Launcher v1.0.2: Co lap 100% khoi launcher khac (.lunc-launcher), them bao mat chong debug & ma hoa chong dich nguoc ProGuard.",
+  "notes": "Lunc Launcher v1.0.3: Che do May Yeu (toi uu FPS toi da, an launcher khi vao game tiet kiem RAM) va chuc nang Reset xoa sach 100% du lieu tren o dia.",
   "mandatory": false
 }
