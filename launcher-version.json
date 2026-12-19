@@ -1,9 +1,9 @@
 {
-  "version": "1.2.3",
-  "title": "Lunc Launcher v1.2.3 - Sua Loi Vao Game Khi Chon Skin & Menu Cap Nhat Khong CMD",
+  "version": "1.2.4",
+  "title": "Lunc Launcher v1.2.4 - Hien Version Sanh & Loading 60 FPS Muot",
   "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/lunc-launcher.jar",
   "apkUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Sua triet de loi dung man hinh loading khong vao duoc game 26.3 khi chon Skin (chuyen sang nap Skin Resource Pack sieu toc <50ms, khong treo tai Fabric)\n- Thay cua so den CMD bang hop thoai Loading Cap Nhat muot ngay trong launcher + tu dong mo khoa JAR & khoi dong lai khong bao gio bao 'Cannot replace launcher'\n- Don sach ma nguon thua va hop nhat 1 nhanh Git main duy nhat",
+  "notes": "- Hien thi nhan phien ban (v1.2.4) ngay tren thanh tieu de sanh chinh\n- Nang cap Sảnh Chờ 60 FPS cache anh GPU (chay muot deu 0% -> 100%, het giat lag)\n- Hien thi tung buoc kiem tra & tai tep game ro rang tren thanh tien trinh\n- Loai bo 100% cua so den CMD khi cap nhat (dung wscript an hoan toan)",
   "mandatory": false
 }
