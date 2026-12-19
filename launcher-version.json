@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.0.9",
-  "title": "Lunc Launcher v1.0.9 - Tach Rieng Danh Muc Skin & Tai Khoan",
+  "version": "1.1.0",
+  "title": "Lunc Launcher v1.1.0 - Dang Nhap Ely.by & Loading Muot 100%",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Tach rieng 2 danh muc doc lap tren thanh menu: Skin nhan vat (co san khau xem truoc lon) va Tai khoan\n- Them icon ao Skin net manh toi gian dong bo giao dien",
+  "notes": "- Go bo dang nhap Xbox, thay bang dang nhap Ely.by mien phi (ho tro dong bo Skin Online & Danh sach ban be)\n- Sua thanh tien trinh Sanh Cho (Splash Screen) chay muot tron ven 0% -> 100% truoc khi mo launcher\n- Nang cap thanh tai & nut CHOI NGAY co hieu ung chuyen dong muot va vong xoay loading sac net",
   "mandatory": false
 }
