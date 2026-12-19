@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "title": "Lunc Launcher v1.2.1 - Sua Loi Cap Nhat & Giao Dien Sac Net",
+  "version": "1.2.2",
+  "title": "Lunc Launcher v1.2.2 - Sua Skin 3D Layer 2, Pill Trang Thai & Splash",
   "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/lunc-launcher.jar",
   "apkUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Sua triet de loi khong hien hop thoai Cap Nhat khi co ban moi (tu dong chuyen sang kenh cap nhat nhanh, khong gioi han luot tai)\n- Lam sac net khung thoai linh vat Nghe Lunc & bo toan bo chu ky thuat trong Quan ly Mods\n- Dong bo Kho Skin 3D 360 do, danh sach nguoi choi online that & Username Ely.by",
+  "notes": "- Hien thi day du lop ngoai 3D (Mu/Ao khoac/Tay ao/Quan - Hat & Overlay layers) tren model Skin 3D 360 do\n- Sua loi mat chu thanh trang thai may chu & chong tran nut trong Kho Skin\n- Sua man hinh Sanh Cho (Splash Screen) hien thi on dinh tren moi GPU Windows",
   "mandatory": false
 }
