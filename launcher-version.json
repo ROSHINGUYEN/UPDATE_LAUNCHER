@@ -1,8 +1,8 @@
 {
-  "version": "1.3.2",
-  "title": "Lunc Launcher v1.3.2 — Sửa Giao Diện Voice Chat & Tab Giới Thiệu",
-  "notes": "- Sửa triệt để lỗi ô chọn Micro & Loa bị nền trắng chữ trắng trong tab Voice Chat (chuyển sang giao diện tối Obsidian sắc nét)\n- Thay thanh kéo Âm lượng Loa & Lọc ồn Mic bằng thanh trượt bo tròn phát sáng đồng bộ giao diện Launcher\n- Bao gồm đầy đủ tính năng cài 1 chạm Mod Simple Voice Chat (26.3) & tab Giới thiệu (máy chủ, tác giả Roshi Nguyen, phiên bản & danh sách Mods)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.2/releases/lunc-launcher.jar",
-  "sha256": "3ccbb6a80530e6fb70f49093bf835105a51876e02383fbb56508634e380a2543",
+  "version": "1.3.3",
+  "title": "Lunc Launcher v1.3.3 — Tự Cài Simple Voice Chat & Bố Cục Giới Thiệu",
+  "notes": "- Chuyển mục Giới thiệu xuống cuối danh mục bên trái và sửa sạch bố cục chữ (hết tràn ngang, hết thanh cuộn trắng)\n- Tự động tải & cài đặt sẵn Mod Simple Voice Chat (26.3) ngay khi mở Launcher mới\n- Đã bao gồm bản sửa ô chọn Micro/Loa nền tối sắc nét và thanh trượt bo tròn trong tab Voice Chat",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.3/releases/lunc-launcher.jar",
+  "sha256": "067f6f89def1d4abee771f71be439595de095841d60b69e2be0a923c1cf2aeef",
   "mandatory": false
 }
