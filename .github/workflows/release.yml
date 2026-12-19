@@ -1,0 +1,24 @@
+name: Publish Lunc Launcher Update
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Lunc Launcher ${{ github.ref_name }}
+          body: "Bản cập nhật chính thức Lunc Launcher ${{ github.ref_name }} (PC & Mobile Crossplay 26.3)."
+          files: |
+            releases/lunc-launcher.jar
+            releases/LuncLauncher.apk
+            launcher-version.json
