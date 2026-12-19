@@ -1,9 +1,9 @@
 {
-  "version": "1.2.2",
-  "title": "Lunc Launcher v1.2.2 - Sua Skin 3D Layer 2, Pill Trang Thai & Splash",
+  "version": "1.2.3",
+  "title": "Lunc Launcher v1.2.3 - Sua Loi Vao Game Khi Chon Skin & Menu Cap Nhat Khong CMD",
   "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/lunc-launcher.jar",
   "apkUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/main/releases/LuncLauncher.apk",
   "sha256": "",
-  "notes": "- Hien thi day du lop ngoai 3D (Mu/Ao khoac/Tay ao/Quan - Hat & Overlay layers) tren model Skin 3D 360 do\n- Sua loi mat chu thanh trang thai may chu & chong tran nut trong Kho Skin\n- Sua man hinh Sanh Cho (Splash Screen) hien thi on dinh tren moi GPU Windows",
+  "notes": "- Sua triet de loi dung man hinh loading khong vao duoc game 26.3 khi chon Skin (chuyen sang nap Skin Resource Pack sieu toc <50ms, khong treo tai Fabric)\n- Thay cua so den CMD bang hop thoai Loading Cap Nhat muot ngay trong launcher + tu dong mo khoa JAR & khoi dong lai khong bao gio bao 'Cannot replace launcher'\n- Don sach ma nguon thua va hop nhat 1 nhanh Git main duy nhat",
   "mandatory": false
 }
