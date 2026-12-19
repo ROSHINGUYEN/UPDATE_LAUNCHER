@@ -1,8 +1,9 @@
 ﻿{
-  "version": "1.0.3",
+  "version": "1.0.4",
+  "title": "Lunc Launcher v1.0.4 - Menu Cap Nhat & Hieu Ung Muot",
   "downloadUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/lunc-launcher.jar",
   "apkUrl": "https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest/download/LuncLauncher.apk",
   "sha256": "",
-  "notes": "Lunc Launcher v1.0.3: Che do May Yeu (toi uu FPS toi da, an launcher khi vao game tiet kiem RAM) va chuc nang Reset xoa sach 100% du lieu tren o dia.",
+  "notes": "- Hien thi hop thoai Cap Nhat tu dong (Title, Version, chi tiet tinh nang) khi mo launcher\n- Nang cap hieu ung linh vat, thanh tai & nut CHOI NGAY muot ma theo delta-time\n- Ho tro Che do May Yeu toi uu FPS & Reset xoa sach 100% du lieu",
   "mandatory": false
 }
