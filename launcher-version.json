@@ -1,8 +1,8 @@
 {
-  "version": "1.2.10",
-  "title": "Lunc Launcher v1.2.10 — Xem Trước 3D Trực Tiếp Skin Ely.by",
-  "notes": "- Tự động tải Skin Online trực tiếp từ tài khoản Ely.by (skinsystem.ely.by) về khung xem trước 3D 360° trong Launcher\n- Thêm nút Đồng bộ Skin Ely.by để tải lại skin mới ngay sau khi bạn thêm skin trên https://ely.by/skins/add\n- Giữ nguyên cấu hình chuẩn vào game: Toàn màn hình, âm thanh 50%, nhảy tự động, Shift chạy & Ctrl rón rén",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.10/releases/lunc-launcher.jar",
-  "sha256": "66a76c5ebfbf192d8724e5e9cf2a1e7cce0b0ccf68a211115b0d85df8c9385fe",
+  "version": "1.2.11",
+  "title": "Lunc Launcher v1.2.11 — Đồng Bộ % Tải, Cài Đặt Game Chuẩn & Mở Nhanh",
+  "notes": "- Đồng bộ 100% chữ và thanh tiến trình % khi tải dữ liệu game\n- Mặc định cấp RAM khuyên dùng 4 GB (4096 MB) cho máy >= 6 GB RAM\n- Cài đặt game mặc định chuẩn: bỏ qua màn hình Narrator, Tiếng Việt, toàn bộ âm thanh 50%, Tự động nhảy Bật, Shift trái chạy nhanh, Ctrl trái rón rén\n- Tăng tốc gấp đôi màn hình Loading -> mở sảnh chính siêu nhanh\n- Thoát Minecraft tự đóng hẳn Launcher (không bật lại sảnh chính, tối ưu RAM/CPU)",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.2.11/releases/lunc-launcher.jar",
+  "sha256": "50363c241bc439c7ac101a4d3da9d0725156af689a3d295e52ebdecef3a1d988",
   "mandatory": false
 }
