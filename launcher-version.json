@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "title": "Lunc Launcher v1.4.0 — Gói Tăng FPS/Giảm RAM Máy Yếu & Sạch Telemetry",
-  "notes": "- Tự động cài bộ 4 mod tăng FPS 3-5x & giảm ~45% RAM cho Minecraft 26.3 (Sodium + FerriteCore + Lithium + ImmediatelyFast) — vào server cực mượt trên máy yếu & 8GB RAM\n- Tắt triệt để 100% quảng cáo, thông báo ngầm, server gợi ý & tiến trình dxdiag thừa của lõi LegacyLauncher\n- Tối ưu RAM Launcher (giải phóng ảnh nền gốc, G1GC tự trả RAM khi ẩn) + tăng tốc tải game (HTTP/2, 8 luồng song song, buffer 64 KB)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.0/releases/lunc-launcher.jar",
-  "sha256": "7aa07c4f3af3207c3dd0813d84bde329adbb71872d660f2065ac65d6ff6aac18",
+  "version": "1.4.1",
+  "title": "Lunc Launcher v1.4.1 — Sửa Sodium, Voice Trong Game & Giao Diện Canvas Mới",
+  "notes": "- Sửa lỗi thiếu mod Sodium 26.3 (tự dọn tệp .tmp hỏng & tải đủ trọn bộ 5 mod: Sodium, FerriteCore, Lithium, ImmediatelyFast, Simple Voice Chat)\n- Sửa triệt để lỗi Simple Voice Chat bị tắt/PTT trong server (tự bật disabled=false, voice_activity_detection=true, microphone_activation_type=VOICE & giữ chuẩn OpenAL)\n- Thiết kế lại toàn bộ nút bấm, nút CHƠI NGAY 3D, menu Sidebar bằng Canvas 2D với hiệu ứng ánh sáng quét chéo, trượt mượt và phát sáng viền khi di chuột",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.1/releases/lunc-launcher.jar",
+  "sha256": "113293cd8295b290bb0a775816fdacd286c08a576cd4c9a797d64265afeb4c84",
   "mandatory": false
 }
