@@ -1,8 +1,8 @@
 {
-  "version": "1.4.1",
-  "title": "Lunc Launcher v1.4.1 — Sửa Sodium, Voice Trong Game & Giao Diện Canvas Mới",
-  "notes": "- Sửa lỗi thiếu mod Sodium 26.3 (tự dọn tệp .tmp hỏng & tải đủ trọn bộ 5 mod: Sodium, FerriteCore, Lithium, ImmediatelyFast, Simple Voice Chat)\n- Sửa triệt để lỗi Simple Voice Chat bị tắt/PTT trong server (tự bật disabled=false, voice_activity_detection=true, microphone_activation_type=VOICE & giữ chuẩn OpenAL)\n- Thiết kế lại toàn bộ nút bấm, nút CHƠI NGAY 3D, menu Sidebar bằng Canvas 2D với hiệu ứng ánh sáng quét chéo, trượt mượt và phát sáng viền khi di chuột",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.1/releases/lunc-launcher.jar",
-  "sha256": "113293cd8295b290bb0a775816fdacd286c08a576cd4c9a797d64265afeb4c84",
+  "version": "1.4.2",
+  "title": "Lunc Launcher v1.4.2 — Đồng Bộ Voice Chat Với Máy Chủ Lunc",
+  "notes": "- Đồng bộ 100% Simple Voice Chat 2.6.28 với máy chủ D:\\MC_Server (psychic-arabs.tun.ply.gg:5423 • VOIP • phạm vi 48 block)\n- Tự động sửa lỗi mất tiếng / rè tiếng qua Playit.gg UDP (nâng output_buffer_size=8, audio_packet_threshold=5 chống tràn bộ đệm 32/32)\n- Tự động mở khóa disabled=false & bật chế độ nói trực tiếp (VOICE + VAD + lọc ồn RNNoise) ngay khi mở Launcher",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.2/releases/lunc-launcher.jar",
+  "sha256": "1988b4a5e7d8197113e1e82d10b458ce7f86977cd0a1c9ac962a2f494c7645fa",
   "mandatory": false
 }
