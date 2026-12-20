@@ -1,8 +1,8 @@
 {
-  "version": "1.4.2",
-  "title": "Lunc Launcher v1.4.2 — Đồng Bộ Voice Chat Với Máy Chủ Lunc",
-  "notes": "- Đồng bộ 100% Simple Voice Chat 2.6.28 với máy chủ D:\\MC_Server (psychic-arabs.tun.ply.gg:5423 • VOIP • phạm vi 48 block)\n- Tự động sửa lỗi mất tiếng / rè tiếng qua Playit.gg UDP (nâng output_buffer_size=8, audio_packet_threshold=5 chống tràn bộ đệm 32/32)\n- Tự động mở khóa disabled=false & bật chế độ nói trực tiếp (VOICE + VAD + lọc ồn RNNoise) ngay khi mở Launcher",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.2/releases/lunc-launcher.jar",
-  "sha256": "1988b4a5e7d8197113e1e82d10b458ce7f86977cd0a1c9ac962a2f494c7645fa",
+  "version": "1.4.3",
+  "title": "Lunc Launcher v1.4.3 — Giao Diện Canvas 2D Sảnh Chờ & Menu Loading",
+  "notes": "- Vẽ lại toàn bộ Menu Loading bằng Canvas 2D: nền cực quang, 18 hạt ánh sáng bay, vòng năng lượng xoay quanh Nghé Lunc, thanh mốc 4 bước & tia sáng tiến trình 60 FPS\n- Vẽ lại Sảnh Chờ Trang Chủ bằng Canvas 2D: thẻ Hero kính mờ có hạt đom đóm bay (tự tắt ở Chế độ máy yếu), radar sóng xanh trạng thái máy chủ\n- Nâng cấp 3 thẻ tính năng sảnh chờ với hiệu ứng lướt sáng, nâng nổi mượt 60 FPS & viền Dock phát sáng",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.3/releases/lunc-launcher.jar",
+  "sha256": "5a4bd15c7227ceb71e9477e42eff5c9fb61d5a5d257c04a8b97ce9fe820f175d",
   "mandatory": false
 }
