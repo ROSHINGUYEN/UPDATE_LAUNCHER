@@ -1,8 +1,8 @@
 {
-  "version": "1.4.3",
-  "title": "Lunc Launcher v1.4.3 — Giao Diện Canvas 2D Sảnh Chờ & Menu Loading",
-  "notes": "- Vẽ lại toàn bộ Menu Loading bằng Canvas 2D: nền cực quang, 18 hạt ánh sáng bay, vòng năng lượng xoay quanh Nghé Lunc, thanh mốc 4 bước & tia sáng tiến trình 60 FPS\n- Vẽ lại Sảnh Chờ Trang Chủ bằng Canvas 2D: thẻ Hero kính mờ có hạt đom đóm bay (tự tắt ở Chế độ máy yếu), radar sóng xanh trạng thái máy chủ\n- Nâng cấp 3 thẻ tính năng sảnh chờ với hiệu ứng lướt sáng, nâng nổi mượt 60 FPS & viền Dock phát sáng",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.3/releases/lunc-launcher.jar",
-  "sha256": "5a4bd15c7227ceb71e9477e42eff5c9fb61d5a5d257c04a8b97ce9fe820f175d",
+  "version": "1.4.4",
+  "title": "Lunc Launcher v1.4.4 — Tối Ưu Giao Diện & Thanh Cuộn Obsidian",
+  "notes": "- Thêm hàng Quick Pills truy cập nhanh (Voice Chat, Mods FPS, Skin 3D, Cài đặt) ngay trên Sảnh chính\n- Thay thanh cuộn mặc định bằng thanh cuộn tối Obsidian mảnh mượt + tối ưu tài nguyên đồ họa giảm GC lag\n- Đồng bộ IP Mobile mới (147.185.221.220:33048) trên tab Giới thiệu & nút Copy 1 chạm",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.4/releases/lunc-launcher.jar",
+  "sha256": "0d1f0b9f7a39759da95d281e41adc05079f2d376ce4178a512d8c591e22917c3",
   "mandatory": false
 }
