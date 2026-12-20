@@ -1,10 +1,10 @@
 {
   "version": "1.5.0",
   "versionCode": 150,
-  "title": "Lunc Launcher Mobile v1.5.0 — Tự Cài Game & Tự Cập Nhật",
-  "notes": "- Tự động tải & mở trình cài đặt MCPE 1.26.40 khi điện thoại chưa có game\n- Hỗ trợ tự động cập nhật Lunc Launcher Mobile 0 giây ngay trong app (SHA-256)\n- Thêm nút Chọn file APK có sẵn + Thông báo 1 chạm vào thẳng server 147.185.221.220:33048",
+  "title": "Lunc Launcher Mobile v1.5.0 â€” Tá»± CÃ i Game & Tá»± Cáº­p Nháº­t",
+  "notes": "- Tá»± Ä‘á»™ng táº£i & má»Ÿ trÃ¬nh cÃ i Ä‘áº·t MCPE 1.26.40 khi Ä‘iá»‡n thoáº¡i chÆ°a cÃ³ game\n- Há»— trá»£ tá»± Ä‘á»™ng cáº­p nháº­t Lunc Launcher Mobile 0 giÃ¢y ngay trong app (SHA-256)\n- ThÃªm nÃºt Chá»n file APK cÃ³ sáºµn + ThÃ´ng bÃ¡o 1 cháº¡m vÃ o tháº³ng server 147.185.221.220:33048",
   "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.0/releases/LuncLauncher-Mobile.apk",
-  "sha256": "21f6a3c7e872015612f5bfcade08e9840b51c2f6d67971c10d5fe889fb0f09e5",
+  "sha256": "5c553756ad9ca36c54175c22c3b65444ab0df0e3d1d9696ca120d341d6a2b417",
   "mcpeMinVersion": "1.26.40",
   "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
   "mcpeSha256": ""
