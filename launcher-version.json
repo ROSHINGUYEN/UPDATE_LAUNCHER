@@ -1,8 +1,8 @@
 {
-  "version": "1.4.4",
-  "title": "Lunc Launcher v1.4.4 — Tối Ưu Giao Diện & Thanh Cuộn Obsidian",
-  "notes": "- Thêm hàng Quick Pills truy cập nhanh (Voice Chat, Mods FPS, Skin 3D, Cài đặt) ngay trên Sảnh chính\n- Thay thanh cuộn mặc định bằng thanh cuộn tối Obsidian mảnh mượt + tối ưu tài nguyên đồ họa giảm GC lag\n- Đồng bộ IP Mobile mới (147.185.221.220:33048) trên tab Giới thiệu & nút Copy 1 chạm",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.4/releases/lunc-launcher.jar",
-  "sha256": "0d1f0b9f7a39759da95d281e41adc05079f2d376ce4178a512d8c591e22917c3",
+  "version": "1.4.5",
+  "title": "Lunc Launcher v1.4.5 — Tối Ưu Máy Yếu 4GB/8GB & Tự Mở Lại Khi Thoát Game",
+  "notes": "- Sửa triệt để lỗi thoát Minecraft không tự mở lại Launcher (đồng bộ minecraft.onlaunch, thêm watchdog theo dõi tiến trình game trực tiếp & khôi phục tiêu điểm cửa sổ Windows)\n- Tối ưu mạnh cho máy yếu 4GB/8GB RAM: G1GC nhẹ (-Xmx320m cho Launcher, tự cân bằng 1.5GB/2.5GB cho game), tự cấu hình Sodium & Minecraft 26.3 renderClouds=false\n- Vào game nhanh hơn (~0.8s+ nhờ gỡ bỏ độ trễ chờ nhân tạo) & tự động nâng cấp file cấu hình cũ khi cập nhật\n- Báo rõ nguyên nhân nếu máy chủ cập nhật (UPDATE_LAUNCHER) đang bị khóa Private (404/401)",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.5/releases/lunc-launcher.jar",
+  "sha256": "b945303991bd6245092dcbed29b9084c4d5df81fdfc95f5db2f9de9ce5e7c81f",
   "mandatory": false
 }
