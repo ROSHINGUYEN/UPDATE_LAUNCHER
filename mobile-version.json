@@ -1,10 +1,10 @@
 {
-  "version": "1.5.1",
-  "versionCode": 151,
-  "title": "Lunc Launcher Mobile v1.5.1 — Tự Giải Nén ZIP Cài Game",
-  "notes": "- Sửa triệt để lỗi \"phân tích cú pháp gói\" khi tải Minecraft.zip từ Google Drive\n- Tự động giải nén file .apk bên trong gói ZIP, xóa file ZIP tạm để tiết kiệm bộ nhớ và mở trình cài đặt Android chuẩn xác",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.1/releases/LuncLauncher-Mobile.apk",
-  "sha256": "043b4d494471dfe422be777d564d691ac27b8eb0f913fcdabf03d5d72a6990d7",
+  "version": "1.5.2",
+  "versionCode": 152,
+  "title": "Lunc Launcher Mobile v1.5.2 — Sửa Nút Cập Nhật & Giải Nén ZIP",
+  "notes": "- Sửa lỗi nút Cập nhật Launcher không bấm được khi game chưa cài\n- Tự động giải nén file .apk từ Minecraft.zip (sửa triệt để lỗi phân tích cú pháp gói)",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.2/releases/LuncLauncher-Mobile.apk",
+  "sha256": "deb22f44a980e771ac6c09f7352b6947789f02eea7311260fa8d2f39db4cd4cc",
   "mcpeMinVersion": "1.26.40",
   "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
   "mcpeSha256": ""
