@@ -1,10 +1,10 @@
 {
-  "version": "1.5.4",
-  "versionCode": 154,
-  "title": "Lunc Launcher Mobile v1.5.4 — Tự Cài Mod Tiếng Việt (.mcpack)",
-  "notes": "- Giải nén đồng thời cả Minecraft_PE_26.40.apk và Ty-el_Vietnamese_v1.6.6.mcpack từ Minecraft.zip\n- Sau khi cài xong Minecraft, tự động mở MCPE để nhập luôn Mod Tiếng Việt (kèm nút Cài Mod Tiếng Việt 1 chạm ngay tại sảnh)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.4/releases/LuncLauncher-Mobile.apk",
-  "sha256": "8930d5de9f2bcfd6344022739bce9c58961b6bc9e039f8143da834350ba076d0",
+  "version": "1.5.5",
+  "versionCode": 155,
+  "title": "Lunc Launcher Mobile v1.5.5 — Tự Mở Game, Cài Việt Hóa & Vào Server",
+  "notes": "- Ngay sau khi cài xong Minecraft PE, tự động mở MCPE nhập Mod Tiếng Việt (Ty-el_Vietnamese_v1.6.6.mcpack)\n- Tự ghim thông báo 1 chạm \"⚡ Bấm vào đây để vào thẳng Server Lunc\" để đăng nhập Xbox xong là nối thẳng vào 147.185.221.220:33048\n- Tự động mở game & kết nối server ngay khi phát hiện MCPE vừa cài hoàn tất",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.5/releases/LuncLauncher-Mobile.apk",
+  "sha256": "d1e1922e5a296aa0e3511517e24b065ff7054e74f851a7397200019c37f01433",
   "mcpeMinVersion": "1.26.40",
   "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
   "mcpeSha256": ""
