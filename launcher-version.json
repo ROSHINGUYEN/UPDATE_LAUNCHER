@@ -1,8 +1,8 @@
 {
-  "version": "1.3.9",
-  "title": "Lunc Launcher v1.3.9 — Ổn Định Toàn Diện Cho Máy 8GB & 16GB RAM",
-  "notes": "- Gỡ bỏ -XX:+AlwaysPreTouch gây treo/tràn RAM ảo (pagefile) khi mở game trên máy 8GB & 16GB\n- Tự động cân bằng RAM an toàn: 3 GB cho máy 8GB RAM (chống Windows ép đóng game) và 4 GB cho máy 16GB+ RAM\n- Nâng cấp JVM Launcher lên 384MB + G1GC + tắt Direct3D9 cũ (-Dsun.java2d.d3d=false) để loại bỏ đơ/đen màn hình trên laptop\n- Vá rò rỉ luồng HttpClient khi tải Skin Ely.by và tránh vẽ lại giao diện thừa mỗi 20 giây",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.3.9/releases/lunc-launcher.jar",
-  "sha256": "868f76c07b2072fa0c6f30a95eed3fbf0e8b0b83fb5d481dd51df8602d71d56a",
+  "version": "1.4.0",
+  "title": "Lunc Launcher v1.4.0 — Gói Tăng FPS/Giảm RAM Máy Yếu & Sạch Telemetry",
+  "notes": "- Tự động cài bộ 4 mod tăng FPS 3-5x & giảm ~45% RAM cho Minecraft 26.3 (Sodium + FerriteCore + Lithium + ImmediatelyFast) — vào server cực mượt trên máy yếu & 8GB RAM\n- Tắt triệt để 100% quảng cáo, thông báo ngầm, server gợi ý & tiến trình dxdiag thừa của lõi LegacyLauncher\n- Tối ưu RAM Launcher (giải phóng ảnh nền gốc, G1GC tự trả RAM khi ẩn) + tăng tốc tải game (HTTP/2, 8 luồng song song, buffer 64 KB)",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.0/releases/lunc-launcher.jar",
+  "sha256": "7aa07c4f3af3207c3dd0813d84bde329adbb71872d660f2065ac65d6ff6aac18",
   "mandatory": false
 }
