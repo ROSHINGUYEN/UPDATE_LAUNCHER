@@ -1,10 +1,10 @@
 {
-  "version": "1.5.2",
-  "versionCode": 152,
-  "title": "Lunc Launcher Mobile v1.5.2 — Sửa Nút Cập Nhật & Giải Nén ZIP",
-  "notes": "- Sửa lỗi nút Cập nhật Launcher không bấm được khi game chưa cài\n- Tự động giải nén file .apk từ Minecraft.zip (sửa triệt để lỗi phân tích cú pháp gói)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.2/releases/LuncLauncher-Mobile.apk",
-  "sha256": "deb22f44a980e771ac6c09f7352b6947789f02eea7311260fa8d2f39db4cd4cc",
+  "version": "1.5.3",
+  "versionCode": 153,
+  "title": "Lunc Launcher Mobile v1.5.3 — Giao Diện Gọn 1 Màn Hình & Tự Ngừng Tải Khi Có Update",
+  "notes": "- Giữ tự động tải & giải nén MCPE 1.26.40 khi máy chưa có game\n- Nếu có bản cập nhật Launcher mới: tự động ngừng tải ngầm ngay lập tức để bấm Cập nhật 1 chạm\n- Gom gọn giao diện Sảnh Mobile vừa khít 1 màn hình điện thoại, thêm nút Hủy tải",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.3/releases/LuncLauncher-Mobile.apk",
+  "sha256": "adfab318b2d903b886d78c1bb3471999562362ad5c7acfdc1262f98094161b4c",
   "mcpeMinVersion": "1.26.40",
   "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
   "mcpeSha256": ""
