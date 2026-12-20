@@ -1,0 +1,11 @@
+{
+  "version": "1.5.0",
+  "versionCode": 150,
+  "title": "Lunc Launcher Mobile v1.5.0 — Tự Cài Game & Tự Cập Nhật",
+  "notes": "- Tự động tải & mở trình cài đặt MCPE 1.26.40 khi điện thoại chưa có game\n- Hỗ trợ tự động cập nhật Lunc Launcher Mobile 0 giây ngay trong app (SHA-256)\n- Thêm nút Chọn file APK có sẵn + Thông báo 1 chạm vào thẳng server 147.185.221.220:33048",
+  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.5.0/releases/LuncLauncher-Mobile.apk",
+  "sha256": "21f6a3c7e872015612f5bfcade08e9840b51c2f6d67971c10d5fe889fb0f09e5",
+  "mcpeMinVersion": "1.26.40",
+  "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
+  "mcpeSha256": ""
+}
