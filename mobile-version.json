@@ -1,10 +1,10 @@
 {
-    "version":  "1.6.1",
-    "versionCode":  161,
-    "title":  "Lunc Launcher Mobile v1.6.1 — Tải Game Chống Ngắt Mạng \u0026 Tự Nối Tiếp",
-    "notes":  "- Thêm dịch vụ tải nền Foreground Service + WakeLock: khóa màn hình hay chuyển app vẫn tải ổn định\n- Tự động nối tiếp tải bằng HTTP Range (206) + tự thử lại tới 8 lần khi rớt mạng/chuyển sóng\n- Chống lỗi Socket treo (Accept-Encoding: identity + Connection: close) \u0026 tự xử lý trang xác nhận Google Drive\n- Lưu tệp tải bền vững (files/downloads/), kiểm tra dung lượng trống \u0026 tự dọn ~370 MB sau khi cài xong\n- Không tự nhảy sang Chrome khi lỗi: thêm nút Tiếp tục tải \u0026 Mở Drive ngay trên thẻ tải\n- Khôi phục nút Chọn APK / ZIP, sửa trạng thái máy chủ PE (Đang kiểm tra / Online / Offline — chạm để thử lại) \u0026 báo rõ lỗi HTTP 404/401 kho cập nhật",
-    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.1/releases/LuncLauncher-Mobile.apk",
-    "sha256":  "2d535e0bbeb1c671a289d2c7a7d038294606c123d70510a79cd39cbe8c050323",
+    "version":  "1.6.2",
+    "versionCode":  162,
+    "title":  "Lunc Launcher Mobile v1.6.2 — Trình Cài Đặt Chuẩn Android 14–15 \u0026 Báo Lỗi Chi Tiết",
+    "notes":  "- Chuyển sang API cài đặt chuẩn PackageInstaller.Session (tương thích tốt hơn với Android 14–15 / One UI 7 / HyperOS / ColorOS khi cài tệp APK lớn)\n- Thêm bộ nhận trạng thái LuncInstallReceiver bắt chính xác mã lỗi hệ thống (EXTRA_STATUS / EXTRA_STATUS_MESSAGE)\n- Hiển thị rõ lý do khi cài thất bại: lệch chip (ABI máy vs ABI APK), xung đột chữ ký, thiếu dung lượng, Play Protect/Auto Blocker hoặc tệp lỗi\n- Thêm nút Xóa cache \u0026 tải lại và Thử cài kiểu cũ ngay trong hộp thoại chẩn đoán",
+    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.2/releases/LuncLauncher-Mobile.apk",
+    "sha256":  "26bd0138e6c44f3fba3e9a442a3099793af4801f47b2d6ede8de24e983864e13",
     "mcpeMinVersion":  "1.26.40",
     "mcpeInstallUrl":  "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
     "mcpeSha256":  ""
