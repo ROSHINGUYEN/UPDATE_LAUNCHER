@@ -1,11 +1,11 @@
 {
-  "version": "1.6.0",
-  "versionCode": 160,
-  "title": "Lunc Launcher Mobile v1.6.0 — Giao Diện Canvas 2D Đỉnh Cao & Tiết Kiệm Pin",
-  "notes": "- Vẽ mới nút vàng CHƠI NGAY bằng Canvas 2D (vệt lướt sáng chéo 60 FPS + nhấn nổi 3D giống bản PC)\n- Thanh tiến trình Canvas phát sáng (Ngọc -> Vàng) + chấm sóng radar xanh Online\n- Đệm sẵn nền Cực Quang giúp giảm >65% CPU/GPU & tiết kiệm pin rõ rệt trên điện thoại",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.0/releases/LuncLauncher-Mobile.apk",
-  "sha256": "f8a8e4a3117beb9e644e2c001a9c6e1bff4bcb14fe620475686810e9d0fa8b34",
-  "mcpeMinVersion": "1.26.40",
-  "mcpeInstallUrl": "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
-  "mcpeSha256": ""
+    "version":  "1.6.1",
+    "versionCode":  161,
+    "title":  "Lunc Launcher Mobile v1.6.1 — Tải Game Chống Ngắt Mạng \u0026 Tự Nối Tiếp",
+    "notes":  "- Thêm dịch vụ tải nền Foreground Service + WakeLock: khóa màn hình hay chuyển app vẫn tải ổn định\n- Tự động nối tiếp tải bằng HTTP Range (206) + tự thử lại tới 8 lần khi rớt mạng/chuyển sóng\n- Chống lỗi Socket treo (Accept-Encoding: identity + Connection: close) \u0026 tự xử lý trang xác nhận Google Drive\n- Lưu tệp tải bền vững (files/downloads/), kiểm tra dung lượng trống \u0026 tự dọn ~370 MB sau khi cài xong\n- Không tự nhảy sang Chrome khi lỗi: thêm nút Tiếp tục tải \u0026 Mở Drive ngay trên thẻ tải\n- Khôi phục nút Chọn APK / ZIP, sửa trạng thái máy chủ PE (Đang kiểm tra / Online / Offline — chạm để thử lại) \u0026 báo rõ lỗi HTTP 404/401 kho cập nhật",
+    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.1/releases/LuncLauncher-Mobile.apk",
+    "sha256":  "2d535e0bbeb1c671a289d2c7a7d038294606c123d70510a79cd39cbe8c050323",
+    "mcpeMinVersion":  "1.26.40",
+    "mcpeInstallUrl":  "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
+    "mcpeSha256":  ""
 }
