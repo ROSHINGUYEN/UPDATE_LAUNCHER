@@ -6,7 +6,7 @@ Kho phát hành bản cập nhật tự động cho **Lunc Launcher** — máy c
 
 | Nền tảng | Phiên bản | Tải trực tiếp | Trang Release |
 | :--- | :--- | :--- | :--- |
-| **Android Mobile (APK)** | `v1.6.2` | [Tải LuncLauncher-Mobile.apk](https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.2/releases/LuncLauncher-Mobile.apk) | [mobile-v1.6.2](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/tag/mobile-v1.6.2) |
+| **Android Mobile (APK)** | `v1.6.3` | [Tải LuncLauncher-Mobile.apk](https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.3/releases/LuncLauncher-Mobile.apk) | [mobile-v1.6.3](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/tag/mobile-v1.6.3) |
 | **PC Windows (JAR)** | `v1.4.5` | [Tải lunc-launcher.jar](https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.5/releases/lunc-launcher.jar) | [v1.4.5](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/tag/v1.4.5) |
 
 - **Tất cả phiên bản (PC & Mobile):** https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases

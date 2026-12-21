@@ -1,10 +1,10 @@
 {
-    "version":  "1.6.2",
-    "versionCode":  162,
-    "title":  "Lunc Launcher Mobile v1.6.2 — Trình Cài Đặt Chuẩn Android 14–15 \u0026 Báo Lỗi Chi Tiết",
-    "notes":  "- Chuyển sang API cài đặt chuẩn PackageInstaller.Session (tương thích tốt hơn với Android 14–15 / One UI 7 / HyperOS / ColorOS khi cài tệp APK lớn)\n- Thêm bộ nhận trạng thái LuncInstallReceiver bắt chính xác mã lỗi hệ thống (EXTRA_STATUS / EXTRA_STATUS_MESSAGE)\n- Hiển thị rõ lý do khi cài thất bại: lệch chip (ABI máy vs ABI APK), xung đột chữ ký, thiếu dung lượng, Play Protect/Auto Blocker hoặc tệp lỗi\n- Thêm nút Xóa cache \u0026 tải lại và Thử cài kiểu cũ ngay trong hộp thoại chẩn đoán",
-    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.2/releases/LuncLauncher-Mobile.apk",
-    "sha256":  "26bd0138e6c44f3fba3e9a442a3099793af4801f47b2d6ede8de24e983864e13",
+    "version":  "1.6.3",
+    "versionCode":  163,
+    "title":  "Lunc Launcher Mobile v1.6.3 — Báo Lỗi Tự Động Bảo Mật (Mã Hóa AES-256-GCM)",
+    "notes":  "- Tự động gửi chi tiết lỗi crash, tải game, cài đặt (kèm chip ABI máy vs APK, dung lượng trống) về hệ thống log Discord\n- Mã hóa đầu cuối AES-256-GCM + khóa băm SHA-256 khi build, tuyệt đối không lưu webhook/key dạng văn bản trong mã nguồn hay APK\n- Tự ẩn token nhạy cảm \u0026 chống spam (tối đa 10 báo cáo/phiên, lọc trùng 60 giây)",
+    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.3/releases/LuncLauncher-Mobile.apk",
+    "sha256":  "b687b4bed14ecc049c01dea23b9e11d02f2e4653d2412803f2b6fa7049455dee",
     "mcpeMinVersion":  "1.26.40",
     "mcpeInstallUrl":  "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
     "mcpeSha256":  ""
