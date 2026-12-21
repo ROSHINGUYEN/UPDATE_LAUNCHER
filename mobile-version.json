@@ -1,11 +1,17 @@
 {
-    "version":  "1.6.3",
-    "versionCode":  163,
-    "title":  "Lunc Launcher Mobile v1.6.3 — Báo Lỗi Tự Động Bảo Mật (Mã Hóa AES-256-GCM)",
-    "notes":  "- Tự động gửi chi tiết lỗi crash, tải game, cài đặt (kèm chip ABI máy vs APK, dung lượng trống) về hệ thống log Discord\n- Mã hóa đầu cuối AES-256-GCM + khóa băm SHA-256 khi build, tuyệt đối không lưu webhook/key dạng văn bản trong mã nguồn hay APK\n- Tự ẩn token nhạy cảm \u0026 chống spam (tối đa 10 báo cáo/phiên, lọc trùng 60 giây)",
-    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.3/releases/LuncLauncher-Mobile.apk",
-    "sha256":  "b687b4bed14ecc049c01dea23b9e11d02f2e4653d2412803f2b6fa7049455dee",
+    "version":  "1.6.4",
+    "versionCode":  164,
+    "title":  "Lunc Launcher Mobile v1.6.4 — Tự Chọn 64-bit (1.26.52) / 32-bit (1.26.40) \u0026 Hỗ Trợ .ptch",
+    "notes":  "- Tự động nhận diện chip điện thoại: máy 64-bit (arm64-v8a, Android 10+) tự tải MCPE 1.26.52 (64-bit) kèm Mod Tiếng Việt v1.6.8; máy 32-bit hoặc Android 8–9 tự tải MCPE 1.26.40 (32-bit)\n- Hỗ trợ đầy đủ cả 2 gói Minecraft: com.mojang.minecraftpe và com.mojang.minecraftpe.ptch (nhận diện, mở game, lưu server, tự nhập gói Việt Hóa)\n- Tự thay thế gói .mcpack cũ bằng bản mới nhất khi giải nén \u0026 chặn tải nhầm gói 32-bit trên máy thuần 64-bit",
+    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.4/releases/LuncLauncher-Mobile.apk",
+    "sha256":  "6a112b50399895fa9bd80a8e892d4467c44f4900d8f052dc61d2bffb5679f755",
     "mcpeMinVersion":  "1.26.40",
     "mcpeInstallUrl":  "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
-    "mcpeSha256":  ""
+    "mcpeSha256":  "",
+    "mcpeInstallUrlArm64":  "",
+    "mcpeSha256Arm64":  "",
+    "mcpeVersionArm64":  "1.26.52",
+    "mcpeInstallUrlArm32":  "https://drive.google.com/file/d/1RhADCbOdYJMisI0bx1KTnwRpF5BoPAmB/view?usp=sharing",
+    "mcpeSha256Arm32":  "",
+    "mcpeVersionArm32":  "1.26.40"
 }
