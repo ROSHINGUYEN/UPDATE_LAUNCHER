@@ -1,8 +1,8 @@
 {
-  "version": "1.4.5",
-  "title": "Lunc Launcher v1.4.5 — Tối Ưu Máy Yếu 4GB/8GB & Tự Mở Lại Khi Thoát Game",
-  "notes": "- Sửa triệt để lỗi thoát Minecraft không tự mở lại Launcher (đồng bộ minecraft.onlaunch, thêm watchdog theo dõi tiến trình game trực tiếp & khôi phục tiêu điểm cửa sổ Windows)\n- Tối ưu mạnh cho máy yếu 4GB/8GB RAM: G1GC nhẹ (-Xmx320m cho Launcher, tự cân bằng 1.5GB/2.5GB cho game), tự cấu hình Sodium & Minecraft 26.3 renderClouds=false\n- Vào game nhanh hơn (~0.8s+ nhờ gỡ bỏ độ trễ chờ nhân tạo) & tự động nâng cấp file cấu hình cũ khi cập nhật\n- Báo rõ nguyên nhân nếu máy chủ cập nhật (UPDATE_LAUNCHER) đang bị khóa Private (404/401)",
-  "downloadUrl": "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.5/releases/lunc-launcher.jar",
-  "sha256": "b945303991bd6245092dcbed29b9084c4d5df81fdfc95f5db2f9de9ce5e7c81f",
-  "mandatory": false
+    "version":  "1.4.6",
+    "title":  "Lunc Launcher v1.4.6 — Báo Lỗi Tự Động Bảo Mật (Mã Hóa AES-256-GCM)",
+    "notes":  "- Tự động gửi lỗi crash, khởi động, cập nhật \u0026 lỗi Minecraft về hệ thống log Discord (kèm thông số OS, Java, RAM)\n- Mã hóa đầu cuối AES-256-GCM + khóa băm SHA-256 khi build, tuyệt đối không lưu webhook/key dạng văn bản trong Git hay JAR\n- Tự ẩn token/mật khẩu nhạy cảm \u0026 chống spam (tối đa 10 báo cáo/phiên, lọc trùng 60 giây)",
+    "downloadUrl":  "https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.6/releases/lunc-launcher.jar",
+    "sha256":  "020d7ed04452493bb54f4039ddc88be822e3ca2d060f79e1540798a71b49831f",
+    "mandatory":  false
 }
