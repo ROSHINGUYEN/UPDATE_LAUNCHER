@@ -1,39 +1,20 @@
 ﻿# LUNC LAUNCHER — Kho Cập Nhật Chính Thức (PC & Mobile)
 
-Kho phát hành bản cập nhật tự động cho **Lunc Launcher** — máy chủ **Thế Giới Sinh Tồn Lunc** (y: Roshi Nguyen).
-
-- **PC (Java Edition 26.3):** psychic-complainant.tun.ply.gg
-- **Mobile (Bedrock / PE Crossplay):** psychic-composers.tun.ply.gg:18735
-- **Discord:** https://discord.gg/aR9tyZVt8Q
+Kho phát hành bản cập nhật tự động cho **Lunc Launcher** — máy chủ **Thế Giới Sinh Tồn Lunc** (by Roshi Nguyen).
 
 ## Tải bản mới nhất
-- **Trang phát hành (Releases):** https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/latest
-- **Android (APK):** eleases/LuncLauncher.apk
-- **Bản vá nhanh PC (JAR):** eleases/lunc-launcher.jar
-"@
 
-Set-Content -Path "C:\Users\Tinhd\.gemini\antigravity\brain\361b7e04-4dc8-4f86-8fc8-9a0fb99a844d\scratch\update-repo\.github\workflows\release.yml" -Encoding UTF8 -Value @"
-name: Publish Lunc Launcher Update
+| Nền tảng | Phiên bản | Tải trực tiếp | Trang Release |
+| :--- | :--- | :--- | :--- |
+| **Android Mobile (APK)** | `v1.6.1` | [Tải LuncLauncher-Mobile.apk](https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/mobile-v1.6.1/releases/LuncLauncher-Mobile.apk) | [mobile-v1.6.1](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/tag/mobile-v1.6.1) |
+| **PC Windows (JAR)** | `v1.4.5` | [Tải lunc-launcher.jar](https://raw.githubusercontent.com/ROSHINGUYEN/UPDATE_LAUNCHER/v1.4.5/releases/lunc-launcher.jar) | [v1.4.5](https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases/tag/v1.4.5) |
 
-on:
-  push:
-    tags:
-      - 'v*'
+- **Tất cả phiên bản (PC & Mobile):** https://github.com/ROSHINGUYEN/UPDATE_LAUNCHER/releases
 
-permissions:
-  contents: write
+## Thông tin máy chủ
 
-jobs:
-  publish:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
-        with:
-          name: Lunc Launcher ${{ github.ref_name }}
-          body: "Bản cập nhật chính thức Lunc Launcher ${{ github.ref_name }} (PC & Mobile Crossplay 26.3)."
-          files: |
-            releases/lunc-launcher.jar
-            releases/LuncLauncher.apk
-            launcher-version.json
+- **PC (Java Edition — Fabric 26.3):** `psychic-complainant.tun.ply.gg`
+- **Mobile (Bedrock / PE — MCPE 1.26.40+):** `147.185.221.220:33048`
+- **Discord cộng đồng:** https://discord.gg/aR9tyZVt8Q
+
+> **Lưu ý:** Nhãn **Latest** trên GitHub được giữ cho bản **PC** (`v*`) để đảm bảo luồng dự phòng tự cập nhật `/releases/latest` của launcher PC luôn ổn định. Bản **Mobile** (`mobile-v*`) luôn xuất hiện đầy đủ trong mục **Releases** và được nhận diện tự động qua `mobile-version.json` / tag `mobile-v*`.
